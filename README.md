@@ -18,11 +18,11 @@ Aplicar e implementar las estructuras de datos Pila y Cola en la resolución de 
 Implementación de un navegador web simulado que gestiona el historial de navegación mediante una estructura de pila.
 
 **Requerimientos cumplidos:**
-- ✅ Pila para guardar historial de navegación
-- ✅ Función para visitar nuevas páginas
-- ✅ Retroceder a página anterior
-- ✅ Avanzar a página siguiente (después de retroceder)
-- ✅ Mostra historial completo con indicador visual
+- Pila para guardar historial de navegación
+- Función para visitar nuevas páginas
+- Retroceder a página anterior
+- Avanzar a página siguiente (después de retroceder)
+- Mostra historial completo con indicador visual
 
 **Características:**
 - Validación de URLs (no permite duplicados)
@@ -37,11 +37,11 @@ Implementación de un navegador web simulado que gestiona el historial de navega
 Implementación de un sistema de atención a clientes que respeta el orden de llegada mediante una cola.
 
 **Requerimientos cumplidos:**
-- ✅ Cola con operaciones FIFO (First In First Out)
-- ✅ Registrar nuevos clientes con tickets numerados
-- ✅ Listar clientes en espera en orden de llegada
-- ✅ Atender al siguiente cliente en la cola
-- ✅ Mostrar próximo cliente a atender
+- Cola con operaciones FIFO (First In First Out)
+- Registrar nuevos clientes con tickets numerados
+- Listar clientes en espera en orden de llegada
+- Atender al siguiente cliente en la cola
+- Mostrar próximo cliente a atender
 
 **Características:**
 - Sistema de tickets automáticos
