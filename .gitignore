@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+*.dll
+*.exe
+*.pdb
+*.csproj.user
+*.sln.docstates
+.DS_Store
